@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Admin Portofolio</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,sans-serif;background:#02060E;color:#e6eefc;line-height:1.5}
+    header{position:sticky;top:0;z-index:1;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 5%;background:#050f22;border-bottom:1px solid #1b3a6b}
+    header h1{font-size:1.1rem;margin:0 auto 0 0}
+    main{max-width:760px;margin:auto;padding:20px}
+    p.info{color:#8DBBFF;font-size:.9rem}
+    fieldset{border:1px solid #1b3a6b;border-radius:14px;margin:0 0 18px;padding:16px;background:#08172f;min-width:0}
+    legend{font-weight:700;color:#8DBBFF;padding:0 8px}
+    label{display:block;font-size:.85rem;margin-bottom:10px}
+    input,textarea{display:block;width:100%;margin-top:4px;padding:9px 11px;border-radius:8px;border:1px solid #2a4f8a;background:#02060E;color:inherit;font:inherit}
+    textarea{min-height:90px;resize:vertical}
+    .item{border:1px dashed #2a4f8a;border-radius:10px;padding:12px;margin-bottom:10px}
+    button,a.btn{font:inherit;font-size:.85rem;cursor:pointer;border:1px solid #0356C5;border-radius:30px;padding:7px 16px;background:#0356C5;color:#fff;text-decoration:none}
+    button.ghost{background:none;color:#8DBBFF}
+    #status{width:100%;font-size:.8rem;color:#8DBBFF}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Admin Portofolio</h1>
+    <button class="ghost" id="reset" type="button">Buang draf</button>
+    <a class="btn" href="index.html?pratinjau" target="pratinjau">Pratinjau</a>
+    <button id="unduh" type="button">Unduh data.js</button>
+    <span id="status" role="status"></span>
+  </header>
+  <main>
+    <p class="info">Perubahan disimpan sebagai draf di browser ini saja. Agar tampil untuk pengunjung, tekan <b>Unduh data.js</b> lalu unggah file itu ke repository GitHub (ganti yang lama).</p>
+    <div id="form"></div>
+  </main>
+  <script src="data.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
